@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(node -e \"const t = require\\('./node_modules/tesseract.js'\\); console.log\\(Object.keys\\(t\\)\\)\")",
+      "Bash(node -e \"const {createWorker} = require\\('./node_modules/tesseract.js'\\); console.log\\(createWorker.toString\\(\\).slice\\(0,300\\)\\)\")"
+    ]
+  }
+}
